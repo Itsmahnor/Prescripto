@@ -4,7 +4,7 @@ import {toast} from 'react-toastify'
 export const DocotorContext = createContext()
 
 const DoctorContextProvider = (props) =>{
-    const backenUrl = import.meta.env.VITE_BACKEND_URL
+    const backenUrl = 'https://prescripto-c1gv.vercel.app'
     const[dToken,setDToken] = useState(localStorage.getItem('dToken')?localStorage.getItem('dToken'):'')
     const[appointments,setappointments] = useState([]);
     const[dashData,setDashData]=useState({})
