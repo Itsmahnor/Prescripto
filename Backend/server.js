@@ -17,7 +17,8 @@ connectcloudinary()
 app.use(express.json())
 app.use(cors({
     origin: [
-        'https://prescripto-red-phi.vercel.app'
+        'https://prescripto-red-phi.vercel.app',
+        'https://prescripto-frontend-beta-wine.vercel.app'
     ],
     credentials: true
 }))
