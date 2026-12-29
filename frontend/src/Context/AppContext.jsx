@@ -6,7 +6,7 @@ export const AppContext = createContext()
 
 const AppContextProvider = (props) =>{
     const currencySymbol = '$'
-    const backendUrl = import.meta.env.VITE_BACKEND_URL
+    const backendUrl = 'https://prescripto-c1gv.vercel.app'
 const[doctors,setDoctors] = useState([])
 const[token,setToken] = useState(localStorage.getItem('token')?localStorage.getItem('token'):'')
 const[userdata,setuserdata] = useState(false)

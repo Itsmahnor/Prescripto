@@ -5,7 +5,7 @@ export const AdminContext = createContext()
 
 const AdminContextProvider = (props) =>{
     const[aToken,setAToken] = useState(localStorage.getItem('aToken')?localStorage.getItem('aToken'):'')
-    const BackendURL = import.meta.env.VITE_BACKEND_URL
+    const BackendURL = 'https://prescripto-c1gv.vercel.app'
     const[doctors,setdoctors] = useState([])
     const[appointments,setappointments] = useState([])
     const[dashData,setDashData] = useState(false)
